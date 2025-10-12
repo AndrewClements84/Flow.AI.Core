@@ -8,6 +8,7 @@
 [![Codecov](https://codecov.io/gh/AndrewClements84/Flow.AI.Core/branch/master/graph/badge.svg?token=<CODECOV_TOKEN>)](https://codecov.io/gh/AndrewClements84/Flow.AI.Core)
 [![NuGet](https://img.shields.io/nuget/v/Flow.AI.Core.svg)](https://www.nuget.org/packages/Flow.AI.Core/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Buy Me A Coffee](https://img.shields.io/badge/☕%20Buy%20me%20a%20coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/andrewclements84)
 
 Core contracts and shared models for the **Flow.AI** ecosystem.  
 Used by TokenFlow.AI, PromptFlow.AI, ChatFlow.AI, and ReasonFlow.AI.
